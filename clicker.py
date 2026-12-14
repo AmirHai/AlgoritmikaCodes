@@ -50,3 +50,5 @@ for i in range(num_cards):
    cards.append(new_card)
    x = x + 100
 
+
+""" новый комментарий """
